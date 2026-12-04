@@ -1,4 +1,4 @@
-When several coding agents run in parallel and each says it is done, which report should you believe? `laneproof` counts a task as done only when its evidence passes again on the merged result.
+`laneproof` counts a task as done only when its evidence passes again on the merged result.
 
 - I ran the same tasks four ways, 84 lanes per condition, on Sonnet 5.5 and Haiku 5.5 with hidden checks.
 - laneproof's status was right for all 84 lanes.
