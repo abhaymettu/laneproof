@@ -1,5 +1,6 @@
 {
   "title": "laneproof",
+  "gist": "When several coding agents run in parallel and each says it is done, which report should you believe? A tool that counts a task as done only when its evidence passes again on the merged result.",
   "summary": "Run many coding agents in parallel and count only the work that lands on main with evidence re-run on the merged result.",
   "repo": "https://github.com/abhaymettu/laneproof",
   "paper_pdf": "paper/laneproof.pdf",
@@ -11,5 +12,10 @@
     {"label": "mean wall clock per run: shared vs laneproof", "value": "129 s vs 347 s", "command": "python3 bench/score.py"},
     {"label": "gate run time for 8 tasks, strict vs union merging", "value": "810 s vs 201 s", "command": "python3 bench/score.py"}
   ],
-  "reproduce": "bench/all.sh sonnet 3 4 coupled && python3 bench/score.py"
+  "reproduce": "bench/all.sh sonnet 3 4 coupled && python3 bench/score.py",
+  "site": {
+    "blurb": "When parallel coding agents each say they are done, which report is true? laneproof counts a task as done only when its evidence passes on the merged result, and its status was right for all 84 lanes. A plain shared checkout still finished more tasks, 84/84 against 73/84.",
+    "line": "Which coding agent's \"done\" to believe when many run in parallel",
+    "description": "When parallel coding agents each say they are done, which report is true? laneproof counts a task as done only when its evidence passes again on the merged result. Its status was right for all 84 lanes."
+  }
 }
